@@ -1,6 +1,6 @@
 As the name implies, its sort the value in the array from smallest number to largest number.
 
-#### Counting Sort
+### Counting Sort
 Currently the best sorting algorithm for sorting integer is [counting sort](https://en.wikipedia.org/wiki/Counting_sort).
 ```c
 //	counting_sort_index <input array>, <output index>{, <total index>};
@@ -63,10 +63,13 @@ to sort from largest to smallest value, simply change .@out[.@size -1] into .@ou
 ```
 
 I have used in
-1. [Reward to the guild captured most flags, or have highest score](https://rathena.org/board/topic/72989-capture-the-flag-woe-script/?do=findComment&comment=150735) (outdated - still using comb-sort)
+1. [Reward to the guild captured most flags, or have highest score](https://rathena.org/board/topic/72989-capture-the-flag-woe-script/?do=findComment&comment=150735) (outdated)  
 2. [Reward to the players kill the most monsters](https://rathena.org/board/topic/115299-how-to-make-when-event-ends-announce-the-top-3-winners/) ([script](https://github.com/AnnieRuru/customs/blob/master/scripts/top_hunter.txt))
+3. [List Player's pet eggs - Pet ID sorted](http://herc.ws/board/topic/16567-hpet-egg-renewal-fixing/?do=findComment&comment=90504) ([script](https://github.com/AnnieRuru/Release/blob/master/scripts/Utility/pet_egg_deleter.txt))
 
-#### Comb Sort
+-----------------------------------------------
+
+### Comb Sort
 And the best sorting algorithm to sort strings is [comb sort](https://en.wikipedia.org/wiki/Comb_sort).
 ```c
 // comb_sort_index <input array>, <output index>{, <total index>};
@@ -135,8 +138,8 @@ select * from `char` order by name;
 ```
 
 #### External Links:
-[Merge sort algorithm improvement](http://herc.ws/board/topic/4321-help-me-improve-this-merge-sort-algorithm/) - Credit to Keyworld and Haru for helping me ~
+[Merge sort algorithm improvement](http://herc.ws/board/topic/4321-help-me-improve-this-merge-sort-algorithm/) - Credit to Keyworld and Haru for helping me ~  
 [meko's Array manipulation functions](http://herc.ws/board/topic/14817-array-manipulation-functions/)
 
 #### See also:
-[Shuffle Algorithm]
+[Shuffle Algorithm](https://github.com/AnnieRuru/Release/wiki/Shuffle-Algorithm)
