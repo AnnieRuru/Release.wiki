@@ -19,5 +19,5 @@ The reason why I am started this blog because:-
 2. Write certain scripting guides that I'm not too confident to publish on the forum or wiki  
 3. Some thoughts about the current trend of Hercules or rAthena emulator  
 
-Contact me:  
+### Contact me:  
 [Discord](https://rathena.org/discord/) ([mirror](https://discordapp.com/invite/ZUzbRSp)): AnnieRuru#1609
