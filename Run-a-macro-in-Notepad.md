@@ -1,4 +1,4 @@
-Notepad++ has macro feature, very useful to repeat the same action over again in a file  
+Notepad++ has macro feature, very useful to repeat same action over again in a file  
 A fine example is generate a huge array list
 
 #### Example 1: Generate a full map list in your server
