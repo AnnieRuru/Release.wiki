@@ -55,7 +55,7 @@ prontera,155,185,5	script	dfdsfsadfsdf	1_F_MARIA,{
 }
 ```
 Note : This sort from the smallest value to the largest value
-to sort from largest to smallest value, simply change .@out[.@size -1] into .@out[.@total - .@size]
+to sort from largest to smallest value, simply change `.@out[.@size -1]` into `.@out[.@total - .@size]`
 ```c
 	.@out[.@size -1] = getd( ".@index_"+ .@index +"["+( --.@tmp[.@index] )+"]" );
 		<--- change into --->
