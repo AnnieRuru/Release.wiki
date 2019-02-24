@@ -33,3 +33,9 @@ prontera,155,185,5	script	Daily Quest	1_F_MARIA,{
 }
 ```
 </details> 
+  
+.  
+  
+.  
+Personally I don't really like Github markdown because I can't change font type/size/color ...  
+https://stackoverflow.com/questions/7372428/changing-the-default-github-code-font
