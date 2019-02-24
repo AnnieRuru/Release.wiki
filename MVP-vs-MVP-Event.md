@@ -1,4 +1,4 @@
-[![](https://i.ytimg.com/vi/p4AgdL2slP8/0.jpg)](https://www.youtube.com/embed/p4AgdL2slP8?feature=player_embedded))
+[![](http://img.youtube.com/vi/p4AgdL2slP8/0.jpg)](https://www.youtube.com/embed/p4AgdL2slP8?feature=player_embedded))
 
 Looks fun ?  
 however this event is not control by scripts, but entirely control by GM commands
