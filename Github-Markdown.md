@@ -5,7 +5,7 @@
 add 2 space at the end of the sentence
 
 ### Image resize
-**Source** : https://gist.github.com/uupaa/f77d2bcf4dc7a294d109  
+[**Source**](https://gist.github.com/uupaa/f77d2bcf4dc7a294d109)  
 First line is normal image link, second line will resize the image
 ```
 ![](https://github.com/AnnieRuru/customs/blob/master/screenshots/crashdump_vs_1.png)  
@@ -13,7 +13,7 @@ First line is normal image link, second line will resize the image
 ```
 
 ### Spoiler
-**Source** : https://stackoverflow.com/questions/32814161/how-to-make-spoiler-text-in-github-wiki-pages  
+[**Source**](https://stackoverflow.com/questions/32814161/how-to-make-spoiler-text-in-github-wiki-pages)  
 
 ```
 <details>
