@@ -93,7 +93,7 @@ OnMobDead:
 making rathena instance script easier to learn, but there are 2 drawback
    * rAthena has a bug that prevents you from entering multiple instance,  
 this doesn't exist in hercules. See the spoiler below for details.
-   * not as flexible as Hercules having *instance_timeout script command ...
+   * not as flexible as Hercules having `*instance_timeout` script command ...  
 this value is hardcoded into database so all party has to use the same timeout value
 3. rAthena instance ID start from 1, hercules instance ID start from 0﻿
    * make sure the `*instance_announce` is set to 0 ﻿
